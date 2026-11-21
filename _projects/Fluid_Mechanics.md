@@ -1,9 +1,12 @@
 ---
 layout: project
 title: Fluid Mechanics
-description: The start of something new!
+description: Fluid Mechanics Dissection of Chainsaw
 image: 
 technologies: 
 category: [Fluid Mechanics]
 ---
 
+## Introduction
+
+Our fluid dissection item is a chainsaw.
