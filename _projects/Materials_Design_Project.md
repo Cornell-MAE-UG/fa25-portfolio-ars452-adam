@@ -1,3 +1,11 @@
+---
+layout: project 
+title: Materials Design Project
+description: Design and Analysis of a Torque Wrench Given Parameters
+image: assets/images/GUARD.png
+
+---
+
 # Torque Wrench Design & Finite Element Analysis (FEA)
 
 ## 5.1 Baseline Analysis
