@@ -12,35 +12,57 @@ image: assets/images/GUARD.png
 
 ### 5.1.1 Hand Calculations
 
-1. **Applied Load ($P$)**
-   $$P = \frac{M}{L} = \frac{600\text{ in}\cdot\text{lbf}}{16\text{ in}} = 37.5\text{ lbf}$$
+#### 1. Applied Load ($P$)
 
-2. **Cross-Sectional & Stress Properties**
-   * **Moment of Inertia ($I$):**
-     $$I = \frac{bh^3}{12} = \frac{(0.50\text{ in})(0.45\text{ in})^3}{12} = 3.80 \times 10^{-3}\text{ in}^4$$
-   * **Neutral Axis Distance ($c$):**
-     $$c = \frac{h}{2} = \frac{0.45\text{ in}}{2} = 0.225\text{ in}$$
-   * **Maximum Normal Bending Stress ($\sigma_{\max}$):**
-     $$\sigma_{\max} = \frac{Mc}{I} = \frac{6M}{bh^2} = \frac{6(600\text{ in}\cdot\text{lbf})}{(0.50\text{ in})(0.45\text{ in})^2} = \mathbf{35.56\text{ ksi}}$$
-   * **Load Point Deflection ($\delta$):**
-     $$\delta = \frac{PL^3}{3EI} = \frac{4ML^2}{Ebh^3} = \frac{4(600\text{ in}\cdot\text{lbf})(16\text{ in})^2}{(30 \times 10^6\text{ psi})(0.50\text{ in})(0.45\text{ in})^3} = 0.421\text{ in} \quad (\text{vs. } 1\text{ in limit} \rightarrow \text{Fails})$$
+$$P = \frac{M}{L} = \frac{600\text{ in}\cdot\text{lbf}}{16\text{ in}} = 37.5\text{ lbf}$$
 
-3. **Safety Factors**
-   * **Static Strength Safety Factor ($X_y$):**
-     $$X_y = \frac{S_y}{\sigma_{\max}} = \frac{370\text{ ksi}}{35.556\text{ ksi}} = \mathbf{10.4} \ge 2.0 \quad (\text{Passes})$$
-   * **Crack Growth / Fracture Safety Factor ($X_{K}$):**
-     $$K_I = Y \sigma_{\max} \sqrt{\pi a} = (1.12)(35.556\text{ ksi})\sqrt{\pi(0.04\text{ in})} = 14.117\text{ ksi}\sqrt{\text{in}}$$
-     $$X_K = \frac{K_{IC}}{K_I} = \frac{15\text{ ksi}\sqrt{\text{in}}}{14.117\text{ ksi}\sqrt{\text{in}}} = \mathbf{1.06} < 2.0 \quad (\text{Fails})$$
-   * **Fatigue Stress Safety Factor ($X_f$):**
-     $$X_f = \frac{S_f}{\sigma_a} = \frac{150\text{ ksi}}{35.556\text{ ksi}} = \mathbf{4.22} \ge 1.5 \quad (\text{Passes})$$
+#### 2. Cross-Sectional & Stress Properties
 
-4. **Weight & Cost**
-   * **Volume ($V$)** *(assumed to be a perfect rectangular prism)*:
-     $$V = L \cdot b \cdot h = (16\text{ in})(0.50\text{ in})(0.45\text{ in}) = 3.60\text{ in}^3$$
-   * **Weight ($W$):**
-     $$W = \rho V = (0.29\text{ lb/in}^3)(3.60\text{ in}^3) = \mathbf{1.04\text{ lb}}$$
-   * **Price:**
-     $$\text{Price} = (\$6.00/\text{lb})(1.04\text{ lb}) = \mathbf{\$6.26}$$
+* Moment of Inertia ($I$):
+
+$$I = \frac{bh^3}{12} = \frac{(0.50\text{ in})(0.45\text{ in})^3}{12} = 3.80 \times 10^{-3}\text{ in}^4$$
+
+* Neutral Axis Distance ($c$):
+
+$$c = \frac{h}{2} = \frac{0.45\text{ in}}{2} = 0.225\text{ in}$$
+
+* Maximum Normal Bending Stress ($\sigma_{\max}$):
+
+$$\sigma_{\max} = \frac{Mc}{I} = \frac{6M}{bh^2} = \frac{6(600\text{ in}\cdot\text{lbf})}{(0.50\text{ in})(0.45\text{ in})^2} = \mathbf{35.56\text{ ksi}}$$
+
+* Load Point Deflection ($\delta$):
+
+$$\delta = \frac{PL^3}{3EI} = \frac{4ML^2}{Ebh^3} = \frac{4(600\text{ in}\cdot\text{lbf})(16\text{ in})^2}{(30 \times 10^6\text{ psi})(0.50\text{ in})(0.45\text{ in})^3} = 0.421\text{ in} \quad (\text{vs. } 1\text{ in limit} \rightarrow \text{Fails})$$
+
+#### 3. Safety Factors
+
+* Static Strength Safety Factor ($X_y$):
+
+$$X_y = \frac{S_y}{\sigma_{\max}} = \frac{370\text{ ksi}}{35.556\text{ ksi}} = \mathbf{10.4} \ge 2.0 \quad (\text{Passes})$$
+
+* Crack Growth / Fracture Safety Factor ($X_K$):
+
+$$K_I = Y \sigma_{\max} \sqrt{\pi a} = (1.12)(35.556\text{ ksi})\sqrt{\pi(0.04\text{ in})} = 14.117\text{ ksi}\sqrt{\text{in}}$$
+
+$$X_K = \frac{K_{IC}}{K_I} = \frac{15\text{ ksi}\sqrt{\text{in}}}{14.117\text{ ksi}\sqrt{\text{in}}} = \mathbf{1.06} < 2.0 \quad (\text{Fails})$$
+
+* Fatigue Stress Safety Factor ($X_f$):
+
+$$X_f = \frac{S_f}{\sigma_a} = \frac{150\text{ ksi}}{35.556\text{ ksi}} = \mathbf{4.22} \ge 1.5 \quad (\text{Passes})$$
+
+#### 4. Weight & Cost
+
+* Volume ($V$) *(assumed to be a perfect rectangular prism)*:
+
+$$V = L \cdot b \cdot h = (16\text{ in})(0.50\text{ in})(0.45\text{ in}) = 3.60\text{ in}^3$$
+
+* Weight ($W$):
+
+$$W = \rho V = (0.29\text{ lb/in}^3)(3.60\text{ in}^3) = \mathbf{1.04\text{ lb}}$$
+
+* Price:
+
+$$\text{Price} = (\$6.00/\text{lb})(1.04\text{ lb}) = \mathbf{\$6.26}$$
 
 ---
 
@@ -65,35 +87,40 @@ image: assets/images/GUARD.png
 
 ### 5.2.1 Redesign & Simulation Setup
 
-1. **Updated Geometry**
-   * **Handle Cross-Section:** $0.75\text{ in}$ height $\times$ $0.38\text{ in}$ width
-   * **Drive Head:** $0.38\text{ in}$ square drive, $0.50\text{ in}$ total height ($0.40\text{ in}$ flat engagement length), $0.06\text{ in}$ / $0.05\text{ in}$ chamfers/fillets
-   * **Length:** $22.00\text{ in}$
+#### 1. Updated Geometry
 
-   ![CAD Side View](path/to/cad_side_view.png)
-   ![CAD Top View](path/to/cad_top_view.png)
+* **Handle Cross-Section:** $0.75\text{ in}$ height $\times$ $0.38\text{ in}$ width
+* **Drive Head:** $0.38\text{ in}$ square drive, $0.50\text{ in}$ total height ($0.40\text{ in}$ flat engagement length), $0.06\text{ in}$ / $0.05\text{ in}$ chamfers/fillets
+* **Length:** $22.00\text{ in}$
 
-2. **Material Selection: Low Alloy Steel, AISI 4340 (Oil Quenched & Tempered at $650^\circ\text{C}$)**
+![CAD Side View](path/to/cad_side_view.png)
+![CAD Top View](path/to/cad_top_view.png)
 
-   | Property | Value | Unit |
-   | :--- | :--- | :--- |
-   | **Density** | $0.282 - 0.285$ | $\text{lb/in}^3$ |
-   | **Young's Modulus** | $29.7 - 30.9$ | $10^6\text{ psi}$ |
-   | **Yield Strength (Elastic Limit)** | $112 - 136$ | $\text{ksi}$ |
-   | **Tensile Strength** | $125 - 154$ | $\text{ksi}$ |
-   | **Elongation** | $15 - 23$ | $\%$ strain |
-   | **Poisson's Ratio** | $0.285 - 0.295$ | — |
-   | **Fatigue Strength ($10^7$ cycles)** | $56 - 65$ | $\text{ksi}$ |
+#### 2. Material Selection: Low Alloy Steel, AISI 4340 (Oil Quenched & Tempered at $650^\circ\text{C}$)
 
-   > The material selected is **low alloy steel, AISI 4340, oil quenched and tempered at $650^\circ\text{C}$** for its ideal mechanical properties and low cost. This steel maintains a density typical of other forms of steel while exhibiting a high Young's modulus, strong yield/tensile strength, and reliable fatigue resistance.
+| Property | Value | Unit |
+| :--- | :--- | :--- |
+| **Density** | $0.282 - 0.285$ | $\text{lb/in}^3$ |
+| **Young's Modulus** | $29.7 - 30.9$ | $10^6\text{ psi}$ |
+| **Yield Strength (Elastic Limit)** | $112 - 136$ | $\text{ksi}$ |
+| **Tensile Strength** | $125 - 154$ | $\text{ksi}$ |
+| **Elongation** | $15 - 23$ | $\%$ strain |
+| **Poisson's Ratio** | $0.285 - 0.295$ | — |
+| **Fatigue Strength ($10^7$ cycles)** | $56 - 65$ | $\text{ksi}$ |
 
-3. **Boundary Conditions & Loading**
-   ![Boundary Conditions](path/to/boundary_conditions.png)
-   > As shown in the setup, the beam is modeled as a solid body with **Fixed Supports** on the four sides of the square driver (`A`). A force of **27.3 lbf** *(Note: figure label shows `37.5 lbf`)* is applied in the $-Z$ direction on the opposite end face (`B`) to generate a **$600\text{ in}\cdot\text{lbf}$** counterclockwise moment about the driver.
+> The material selected is **low alloy steel, AISI 4340, oil quenched and tempered at $650^\circ\text{C}$** for its ideal mechanical properties and low cost. This steel maintains a density typical of other forms of steel while exhibiting a high Young's modulus, strong yield/tensile strength, and reliable fatigue resistance.
 
-4. **Updated Stress Results** *(To be completed)*
-5. **Updated Deformation Results** *(To be completed)*
-6. **Updated Safety Factors & Cost Comparison** *(To be completed)*
+#### 3. Boundary Conditions & Loading
+
+![Boundary Conditions](path/to/boundary_conditions.png)
+
+> As shown in the setup, the beam is modeled as a solid body with **Fixed Supports** on the four sides of the square driver (`A`). A force of **27.3 lbf** *(Note: figure label shows `37.5 lbf`)* is applied in the $-Z$ direction on the opposite end face (`B`) to generate a **$600\text{ in}\cdot\text{lbf}$** counterclockwise moment about the driver.
+
+#### 4. Updated Stress Results *(To be completed)*
+
+#### 5. Updated Deformation Results *(To be completed)*
+
+#### 6. Updated Safety Factors & Cost Comparison *(To be completed)*
 
 ---
 
