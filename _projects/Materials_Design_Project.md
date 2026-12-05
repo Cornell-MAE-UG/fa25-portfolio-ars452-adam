@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 3/8" Drive Indicating Torque Wrench Design & FEA
+title: "MAE 3270: Final Homework on Torque Wrench Design"
 ---
 
 <script>
@@ -12,6 +12,8 @@ window.MathJax = {
 };
 </script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+# MAE 3270: Final Homework on Torque Wrench Design
 
 # 5.1
 
