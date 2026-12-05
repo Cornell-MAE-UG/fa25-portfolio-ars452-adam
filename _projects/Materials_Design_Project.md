@@ -58,10 +58,11 @@ $$W = \rho V = (0.29\text{ lb/in}^3)(3.60\text{ in}^3) = 1.04\text{ lb}$$
 Price:
 
 $$(\$)(W) = (\$6.00/\text{lb})(1.04\text{ lb}) = \$6.26$$
+![Sample Hand Calculations](assets/images/3270/Screenshot 2026-12-04 194855.png)
 
 ### 2)
 
-![Baseline Total Deformation](images/baseline-deformation.png)
+![Baseline Total Deformation](assets/images/3270/Screenshot 2026-12-04 194904.png)
 ![Baseline Normal Stress](images/baseline-stress.png)
 
 ---
