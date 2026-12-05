@@ -169,8 +169,8 @@ Meanwhile, the maximum stress on the wrench occurs at the interface between the 
 * As the material selected is AISI 4340, a relatively common steel, it can easily be machined and welded using standard equipment such as CNC mills, drills, and surface grinders.
 * This steel has typical metal corrosion resistance properties, meaning that it is rated acceptable in fresh water, weak alkalis, and organic solvents, but is marked as "limited" for salt water and weak acids. It is susceptible to stress corrosion cracking.
 
-![Granta Environmental and Recycling 425C](images/granta-recycling-425c.png)
-![Granta Processing and Durability 425C](images/granta-processing-425c.png)
+<img src="../../assets/images/3270/Screenshot 2026-12-04 185406.png" width=500px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 185433.png" width=500px>
 
 ---
 
