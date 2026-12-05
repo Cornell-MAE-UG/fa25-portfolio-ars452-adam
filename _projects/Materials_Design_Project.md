@@ -119,7 +119,7 @@ The displacement calculated was 0.421 inches, while the FEM displacement was 0.4
 | Fatigue strength at $10^7$ cycles | 75.3 – 87 | $\text{ksi}$ |
 | Fatigue strength model (stress amplitude) | 65.8 – 99.5 | $\text{ksi}$ |
 
-![Granta Mechanical Properties 425C](images/granta-mechanical-425c.png)
+<img src="../../assets/images/3270/Screenshot 2026-12-04 185323.png" width=500px>
 
 The material I selected for my wrench is low-alloy steel, AISI 4340, oil quenched and tempered at $425^{\circ}\text{C}$ for its ideal mechanical properties and low cost. This steel is able to balance a density typical of other steels at $\rho = 0.2835\text{ lbm/in}^3$ while having a high Young's modulus of roughly $E = 30.3\text{ Msi}$. The quench and high-temperature tempering contribute to these favorable mechanical properties and allow for a relatively small cross sectional area.
 
@@ -127,22 +127,22 @@ The material I selected for my wrench is low-alloy steel, AISI 4340, oil quenche
 
 ### 3)
 
-![FEM Loads and Boundary Conditions](images/fem-boundary-conditions.png)
+<img src="../../assets/images/3270/Static Struc.png" width=500px>
 
-As you can see, the beam is set as a solid object with fixed supports on the four sides of the upper 0.4in of the driver. A 27.586lbf applied in the -z direction on the opposite face of the driver, such that it generates a 600in-lbf counterclockwise moment about the driver's central axis (y).
+As you can see, the beam is set as a single object with fixed supports on the four sides of the upper 0.4in of the driver. A 27.586lbf applied in the -z direction on the opposite face of the driver, such that it generates a 600in-lbf counterclockwise moment about the driver's central axis (y).
 
 ---
 
 ### 4)
 
-![FEM Normal Stress Full View](images/fem-stress-full.png)
-![FEM Normal Stress Detail View](images/fem-stress-detail.png)
+<img src="../../assets/images/3270/Stress1.png" width=500px>
+<img src="../../assets/images/3270/Stress2.png" width=500px>
 
 ---
 
 ### 5)
 
-![FEM Total Deformation](images/fem-deformation.png)
+<img src="../../assets/images/3270/Def.png" width=500px>
 
 According to the FEM, the maximum total deformation at the load point is 1.004in, which exceeds the required minimum deflection of 1.00in.
 
