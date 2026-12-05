@@ -164,8 +164,8 @@ Meanwhile, the maximum stress on the wrench occurs at the interface between the 
 
 * According to Solidworks, the volume of the bar is $7.00\text{ in}^3$. With a density of $0.2835\text{ lb/in}^3$,
   $$W = \rho V = (0.2835\text{ lbm/in}^3)(7.00\text{ in}^3) = 1.98\text{ lbm}$$
-* According to Granta, AISI 4340 low-alloy steel costs approximately \$2.00/lbm, meaning that the cost of material for my wrench is $(1.98\text{ lbm}) \times (\$2.00/\text{lbm})$ or \$3.97 per wrench. This is far below the cost of the sample wrench at \$6.26.
-* This material is fully recyclable with a $40\%$–$96\%$ recycle fraction in current supply.
+* According to Granta, AISI 4340 low-alloy steel costs approximately &#36;2.00/lbm, meaning that the cost of material for my wrench is $(1.98\text{ lbm}) \times (\text{\$2.00/lbm})$ or &#36;3.97 per wrench. This is far below the cost of the sample wrench at &#36;6.26.
+* This material is fully recyclable with a $40\%$ recycle fraction in current supply.
 * As the material selected is AISI 4340, a relatively common steel, it can easily be machined and welded using standard equipment such as CNC mills, drills, and surface grinders.
 * This steel has typical metal corrosion resistance properties, meaning that it is rated acceptable in fresh water, weak alkalis, and organic solvents, but is marked as "limited" for salt water and weak acids. It is susceptible to stress corrosion cracking.
 
