@@ -92,7 +92,8 @@ The displacement calculated was 0.421 inches, while the FEM displacement was 0.4
 <img src="../../assets/images/3270/Screenshot 2026-12-04 194954.png" width=800px>
 
 To satisfy the 1.00in minimum deflection requirement while keeping peak bending stresses below the yield, fatigue, and fracture limits of AISI 4340, the overall bar length was extended from 16.00in to 22.00in, (though with a 21.75in moment arm due to an offsetting fillet behind the drive) and the bending-plane thickness was reduced from 0.45 in to 0.42in, since deflection scales with $L^2/h^3$ while bending stress scales with $1/h^2$. Meanwhile, I increased the bar width from 0.50in to 0.54in in order to offset the increase in stress due to the thinner profile while keeping the bar's max bending stress at 70.68 ksi. I also added 0.05in and 0.06in fillets at the base of the drive to mitigate the sharp geometric stress concentration present in the baseline model. This works to reduce the maximum stress of the wrench from 96.16ksi to 80.92ksi.
---
+
+---
 
 ### 2)
 
