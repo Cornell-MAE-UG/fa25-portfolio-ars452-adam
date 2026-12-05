@@ -173,8 +173,6 @@ Meanwhile, the maximum stress on the wrench occurs at the interface between the 
 
 ## 5.2.2 Reflection
 
-This design would clearly be just a first step. A lot of other factors would come into the process and a lot to know. Address the questions below with a few lines for each question.
-
 **1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?**
 
 I would primarily consider the marketing of this product. When selling goods, is it important to differentiate between competitors' offerings, which is where direct marketing comes into play. I would focus on making my product appear more usable than others, such as by adding ergonomically-shaped rubber grips or offering it in multiple different colors that appeal to a wide variety of consumers. I would also consider the packaging I would sell my torque wrench in, ensuring that it lists the technical specifications at a quick glance and can be conveniently recyclable.
