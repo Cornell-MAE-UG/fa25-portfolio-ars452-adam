@@ -58,12 +58,13 @@ $$W = \rho V = (0.29\text{ lb/in}^3)(3.60\text{ in}^3) = 1.04\text{ lb}$$
 Price:
 
 $$(\$)(W) = (\$6.00/\text{lb})(1.04\text{ lb}) = \$6.26$$
+
 <img src="../../assets/images/3270/Screenshot 2026-12-04 194855.png" width=500px>
 
 ### 2)
 
 <img src="../../assets/images/3270/Screenshot 2026-12-04 194904.png" width=500px>
-![Baseline Normal Stress](images/baseline-stress.png)
+<img src="../../assets/images/3270/Screenshot 2026-12-04 194912.png" width=500px>
 
 ---
 
@@ -85,11 +86,12 @@ The displacement calculated was 0.421 inches, while the FEM displacement was 0.4
 
 ### 1)
 
-![CAD Drive Top View](images/cad-drive-top.png)
-![CAD Drive Side Detail](images/cad-drive-side.png)
-![CAD Overall Dimensions](images/cad-overall.png)
+<img src="../../assets/images/3270/Screenshot 2026-12-04 194924.png" width=500px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 194934.png" width=500px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 194943.png" width=500px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 194954.png" width=500px>
 
----
+--
 
 ### 2)
 
