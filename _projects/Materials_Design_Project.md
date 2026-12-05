@@ -59,12 +59,12 @@ Price:
 
 $$(\$)(W) = (\$6.00/\text{lb})(1.04\text{ lb}) = \$6.26$$
 
-<img src="../../assets/images/3270/Screenshot 2026-12-04 194855.png" width=500px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 194855.png" width=800px>
 
 ### 2)
 
-<img src="../../assets/images/3270/Screenshot 2026-12-04 194904.png" width=500px>
-<img src="../../assets/images/3270/Screenshot 2026-12-04 194912.png" width=500px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 194904.png" width=800px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 194912.png" width=800px>
 
 ---
 
@@ -86,10 +86,10 @@ The displacement calculated was 0.421 inches, while the FEM displacement was 0.4
 
 ### 1)
 
-<img src="../../assets/images/3270/Screenshot 2026-12-04 194924.png" width=500px>
-<img src="../../assets/images/3270/Screenshot 2026-12-04 194934.png" width=500px>
-<img src="../../assets/images/3270/Screenshot 2026-12-04 194943.png" width=500px>
-<img src="../../assets/images/3270/Screenshot 2026-12-04 194954.png" width=500px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 194924.png" width=800px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 194934.png" width=800px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 194943.png" width=800px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 194954.png" width=800px>
 
 --
 
@@ -119,7 +119,7 @@ The displacement calculated was 0.421 inches, while the FEM displacement was 0.4
 | Fatigue strength at $10^7$ cycles | 75.3 – 87 | $\text{ksi}$ |
 | Fatigue strength model (stress amplitude) | 65.8 – 99.5 | $\text{ksi}$ |
 
-<img src="../../assets/images/3270/Screenshot 2026-12-04 185323.png" width=500px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 185323.png" width=800px>
 
 The material I selected for my wrench is low-alloy steel, AISI 4340, oil quenched and tempered at $425^{\circ}\text{C}$ for its ideal mechanical properties and low cost. This steel is able to balance a density typical of other steels at $\rho = 0.2835\text{ lbm/in}^3$ while having a high Young's modulus of roughly $E = 30.3\text{ Msi}$. The quench and high-temperature tempering contribute to these favorable mechanical properties and allow for a relatively small cross sectional area.
 
@@ -127,7 +127,7 @@ The material I selected for my wrench is low-alloy steel, AISI 4340, oil quenche
 
 ### 3)
 
-<img src="../../assets/images/3270/Static Struc.png" width=500px>
+<img src="../../assets/images/3270/Static Struc.png" width=800px>
 
 As you can see, the beam is set as a single object with fixed supports on the four sides of the upper 0.4in of the driver. A 27.586lbf applied in the -z direction on the opposite face of the driver, such that it generates a 600in-lbf counterclockwise moment about the driver's central axis (y).
 
@@ -135,14 +135,14 @@ As you can see, the beam is set as a single object with fixed supports on the fo
 
 ### 4)
 
-<img src="../../assets/images/3270/Stress1.png" width=500px>
-<img src="../../assets/images/3270/Stress2.png" width=500px>
+<img src="../../assets/images/3270/Stress1.png" width=800px>
+<img src="../../assets/images/3270/Stress2.png" width=800px>
 
 ---
 
 ### 5)
 
-<img src="../../assets/images/3270/Def.png" width=500px>
+<img src="../../assets/images/3270/Def.png" width=800px>
 
 According to the FEM, the maximum total deformation at the load point is 1.004in, which exceeds the required minimum deflection of 1.00in.
 
@@ -169,8 +169,8 @@ Meanwhile, the maximum stress on the wrench occurs at the interface between the 
 * As the material selected is AISI 4340, a relatively common steel, it can easily be machined and welded using standard equipment such as CNC mills, drills, and surface grinders.
 * This steel has typical metal corrosion resistance properties, meaning that it is rated acceptable in fresh water, weak alkalis, and organic solvents, but is marked as "limited" for salt water and weak acids. It is susceptible to stress corrosion cracking.
 
-<img src="../../assets/images/3270/Screenshot 2026-12-04 185406.png" width=500px>
-<img src="../../assets/images/3270/Screenshot 2026-12-04 185433.png" width=500px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 185406.png" width=800px>
+<img src="../../assets/images/3270/Screenshot 2026-12-04 185433.png" width=800px>
 
 ---
 
