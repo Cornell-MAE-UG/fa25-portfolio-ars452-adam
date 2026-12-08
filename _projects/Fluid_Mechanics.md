@@ -2,7 +2,6 @@
 layout: project
 title: Fluid Mechanics
 description: Fluid Mechanics Dissection of Chainsaw
-technologies: []
 image: "assets/images/chainsaw.HEIC"
 youtube_id_1: "ZIj3GWRkzwo"
 youtube_id_2: "9XilwhGCuy8"
