@@ -11,7 +11,7 @@ Our fluid dissection item is a chainsaw!
 
 ## Project Overview
 
-Me teamates and I dissected a Husqvana-brand chainsaw, and evaluated the fluid systems inside. We looked at how fluids, primarily liquid fuel and air, come together to power the chainsaw. I personally worked on the primer bulb and how it interfaces with the carburetor and air intake.
+Me teamates and I dissected a Husqvarna-brand chainsaw, and evaluated the fluid systems inside. We looked at how fluids, primarily liquid fuel and air, come together to power the chainsaw. I personally worked on the primer bulb and how it interfaces with the carburetor and air intake.
 
 Group Members: Christopher Guillen, Andy Chen, Gabriel Hwang, Issac Jiang
 
