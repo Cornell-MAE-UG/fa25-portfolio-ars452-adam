@@ -3,7 +3,7 @@ layout: project
 title: Fluid Mechanics
 description: Fluid Mechanics Dissection of Chainsaw
 technologies: []
-image: "/assets/images/fluidsimage.JPG"
+image: "assets/images/chainsaw.HEIC"
 youtube_id_1: "ZIj3GWRkzwo"
 youtube_id_2: "9XilwhGCuy8"
 ---
@@ -16,7 +16,7 @@ Me teamates and I dissected a Husqvana-brand chainsaw, and evaluated the fluid s
 
 Group Members: Christopher Guillen, Andy Chen, Gabriel Hwang, Issac Jiang
 
-## Video 1: Tear down
+## Video 1: Teardown Video
 
 {% if page.youtube_id_1 != "" %}
 <iframe
@@ -29,7 +29,7 @@ Group Members: Christopher Guillen, Andy Chen, Gabriel Hwang, Issac Jiang
 </iframe>
 {% endif %}
 
-## Video 2: Dissection Analysis
+## Video 2: Dissection Video
 
 {% if page.youtube_id_2 != "" %}
 <iframe
