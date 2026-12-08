@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "MAE 3260: Geostationary Satellite Control System"
-image: "/fa25-portfolio-ars452-adam/assets/satellite_thumb.png"
+image: "assets/Gemini_Generated_Image_c1ht3lc1ht3lc1ht.jpg"
 ---
 
 # MAE 3260: Geostationary Satellite Control System
